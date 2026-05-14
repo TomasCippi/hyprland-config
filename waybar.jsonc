@@ -6,7 +6,7 @@
 
     "modules-left": ["hyprland/workspaces"],
     "modules-center": ["clock"],
-    "modules-right": ["custom/date","pulseaudio", "network", "cpu", "memory"],
+    "modules-right": ["custom/date", "pulseaudio", "network", "cpu", "memory", "custom/power"],
 
     "hyprland/workspaces": {
         "format": "{id}",
@@ -34,6 +34,12 @@
         "exec": "date '+%d/%m/%Y'",
         "interval": 60
     },
+
+    "custom/power": {
+        "format": "⏻",
+        "on-click": "~/.config/hypr/powermenu.sh",
+        "tooltip": false
+    },   
 
     "pulseaudio": {
         "format": "󰕾 {volume}%",
