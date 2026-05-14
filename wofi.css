@@ -1,0 +1,40 @@
+window {
+    background-color: rgba(20, 20, 20, 0.95);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+}
+
+#input {
+    background-color: rgba(255, 255, 255, 0.05);
+    color: #ffffff;
+    border: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 6px 10px;
+    font-family: "Hack Nerd Font";
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+#inner-box {
+    background-color: transparent;
+    margin-top: 6px;
+}
+
+#outer-box {
+    padding: 10px;
+}
+
+#entry {
+    padding: 6px 8px;
+    border-radius: 6px;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+#entry:selected {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: #ffffff;
+}
+
+image {
+    margin-right: 8px;
+}

@@ -1,0 +1,49 @@
+{
+    "layer": "top",
+    "position": "top",
+    "height": 35,
+    "spacing": 8,
+
+    "modules-left": ["hyprland/workspaces"],
+    "modules-center": ["clock"],
+    "modules-right": ["custom/date","pulseaudio", "network", "cpu", "memory"],
+
+    "hyprland/workspaces": {
+        "format": "{id}",
+        "on-click": "activate"
+    },
+
+    "cpu": {
+    "format": "󰍛 {usage}%",
+    "interval": 2
+},
+
+    "memory": {
+        "format": "󰘚 {used:0.1f}G",
+        "interval": 2
+    },
+
+    "network": {
+        "format-wifi": "󰤨 {essid}",
+        "format-ethernet": "󰈀 Conectado",
+        "format-disconnected": "󰤭 Sin red"
+    },
+
+    "custom/date": {
+        "format": "{}",
+        "exec": "date '+%d/%m/%Y'",
+        "interval": 60
+    },
+
+    "pulseaudio": {
+        "format": "󰕾 {volume}%",
+        "format-muted": "󰖁 Mute",
+        "on-click": "pactl set-sink-mute @DEFAULT_SINK@ toggle"
+    },
+
+
+    "clock": {
+        "format": "{:%H:%M}",
+        "tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>"
+    }
+}

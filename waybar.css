@@ -1,0 +1,60 @@
+* {
+    font-family: "Hack Nerd Font", monospace;
+    font-size: 13px;
+}
+
+window#waybar {
+    background-color: rgba(0, 0, 0, 0.85);
+    color: #ffffff;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+#workspaces button {
+    padding: 0 10px;
+    color: rgba(255, 255, 255, 0.2);
+    border-radius: 0;
+    margin: 0;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+}
+
+#workspaces button.active {
+    color: #ffffff;
+    background: transparent;
+}
+
+#workspaces button:hover {
+    background: transparent;
+    color: rgba(255, 255, 255, 0.5);
+}
+
+#clock {
+    color: #ffffff;
+    font-weight: bold;
+}
+
+#cpu {
+    color: rgba(255, 255, 255, 0.75);
+    padding: 0 10px;
+}
+
+#memory {
+    color: rgba(255, 255, 255, 0.75);
+    padding: 0 10px;
+}
+
+#network {
+    color: rgba(255, 255, 255, 0.75);
+    padding: 0 10px;
+}
+
+#pulseaudio {
+    color: rgba(255, 255, 255, 0.75);
+    padding: 0 10px;
+}
+
+#custom-date {
+    color: rgba(255, 255, 255, 0.75);
+    padding: 0 10px;
+}
